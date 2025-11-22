@@ -1,0 +1,44 @@
+# Dr. NN Astro Engine - Dependencies
+# Last updated: 2025-11-22
+
+# Core astronomical calculations
+pyswisseph==2.10.3.2
+ephem==4.1.5
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.13.1
+
+# Scheduling
+APScheduler==3.10.4
+
+# API and HTTP
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Time zones and datetime
+pytz==2024.1
+python-dateutil==2.8.2
+
+# CLI interface
+click==8.1.7
+tabulate==0.9.0
+colorama==0.4.6
+
+# Notifications
+# Email (built-in smtplib)
+twilio==8.11.1  # For WhatsApp
+python-telegram-bot==20.7
+
+# Data validation
+pydantic==2.5.3
+
+# Configuration
+pyyaml==6.0.1
+
+# Logging
+loguru==0.7.2
+
+# Testing (optional)
+pytest==7.4.3
+pytest-cov==4.1.0

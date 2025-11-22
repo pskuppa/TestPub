@@ -1,0 +1,46 @@
+# Dr. NN Astro Engine - Configuration
+# Copy this to config.local.yaml and customize
+
+database:
+  url: "sqlite:///dr_nn_astro/data/astro_engine.db"
+
+scheduler:
+  daily_snapshot_time: "03:00"  # 24-hour format
+  timezone: "Europe/London"
+
+ayanamsa:
+  default: "LAHIRI"  # Options: LAHIRI, KP, RAMAN
+
+panchang_api:
+  provider: "vedic_rishi"  # Options: vedic_rishi, astrology_api, divine_api
+  api_key: ""  # Set your API key here
+  base_url: "https://api.vedicrishi.com/v1"
+
+notifications:
+  email:
+    enabled: false
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    sender_email: ""
+    sender_password: ""
+
+  whatsapp:
+    enabled: false
+    twilio_account_sid: ""
+    twilio_auth_token: ""
+    twilio_whatsapp_number: ""
+
+  telegram:
+    enabled: false
+    bot_token: ""
+
+  webhook:
+    enabled: false
+    url: ""
+
+defaults:
+  location:
+    name: "London, UK"
+    lat: 51.5074
+    lon: -0.1278
+    timezone: "Europe/London"
