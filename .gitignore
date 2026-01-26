@@ -1,16 +1,43 @@
-# Compiled class file
-*.class
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
 
-# Log file
+# Build outputs
+build/
+dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 *.log
 
-# BlueJ files
-*.ctxt
+# Testing
+coverage/
+.nyc_output/
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
 
-# Package Files #
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.class
 *.jar
 *.war
 *.nar
@@ -18,6 +45,4 @@
 *.zip
 *.tar.gz
 *.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
